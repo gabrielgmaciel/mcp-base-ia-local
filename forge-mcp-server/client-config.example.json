@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "forge": {
+      "command": "python",
+      "args": [
+        "/path/to/forge-mcp-server/forge_mcp_server.py"
+      ]
+    }
+  }
+}
